@@ -1,0 +1,1148 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Ravi writes about AI in academic publishing and the future of the industry — from inside the build, not the sidelines.">
+  <title>Ravi — On the Future of Academic Publishing</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400;1,500&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Progress Bar -->
+  <div class="progress-bar" id="progressBar" role="progressbar" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <nav class="nav" id="nav" role="navigation" aria-label="Main navigation">
+    <div class="nav__inner">
+      <a href="#hero" class="nav__logo">Ravi</a>
+      <div class="nav__links">
+        <a href="#about">About</a>
+        <a href="#services">Writing</a>
+        <a href="#engage">Speaking</a>
+        <a href="#subscribe" class="nav__cta">Subscribe</a>
+      </div>
+      <button class="nav__hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </nav>
+
+  <!-- Mobile Menu -->
+  <div class="mobile-menu" id="mobileMenu" role="dialog" aria-label="Mobile navigation" aria-hidden="true">
+    <a href="#about">About</a>
+    <a href="#services">Writing</a>
+    <a href="#engage">Speaking</a>
+    <a href="#subscribe">Subscribe</a>
+  </div>
+
+  <main>
+
+    <!-- ==============================
+         HERO
+         ============================== -->
+    <section class="hero" id="hero">
+      <div class="hero__inner">
+        <div class="hero__eyebrow">
+          <span class="hero__tag">Thought Leadership in Academic Publishing</span>
+        </div>
+        <h1 class="hero__question">
+          What happens to academic publishing when AI stops being a feature and becomes the foundation?
+        </h1>
+        <p class="hero__supporting">
+          Ravi is a publishing technology founder thinking out loud about where the industry is heading — and what publishers need to do before they get left behind.
+        </p>
+        <form class="hero__form" id="heroForm" novalidate>
+          <div class="hero__form-group">
+            <input
+              type="email"
+              class="hero__input"
+              placeholder="your@email.com"
+              aria-label="Email address"
+              required
+            >
+            <button type="submit" class="hero__btn">Get the insight first</button>
+          </div>
+          <p class="hero__form-note">Written for publishers. No noise. Unsubscribe any time.</p>
+        </form>
+      </div>
+      <div class="hero__scroll" aria-hidden="true">
+        <span>Scroll</span>
+        <div class="hero__scroll-line"></div>
+      </div>
+    </section>
+
+    <!-- Divider -->
+    <div class="divider" aria-hidden="true">
+      <div class="divider__line"></div>
+      <div class="divider__mark">◆</div>
+      <div class="divider__line"></div>
+    </div>
+
+    <!-- ==============================
+         ABOUT
+         ============================== -->
+    <section class="about" id="about">
+      <div class="container">
+
+        <div class="about__top reveal">
+          <span class="label">About</span>
+          <h2 class="heading">I didn't plan to become obsessed with academic publishing.</h2>
+        </div>
+
+        <div class="about__body">
+          <div class="about__text reveal">
+            <p>I came in as a technologist, thinking I'd build a platform and move on. That was a long time ago. :-)</p>
+            <p>Before long, I realised something that surprised me. Academic publishing is one of the most complex, most important, and most underserved industries in the world. Publishers carry extraordinary responsibility — they are the custodians of scientific record, the infrastructure through which human knowledge gets validated and shared. And yet, for decades, the technology supporting that work has lagged embarrassingly behind.</p>
+            <p>I believe that is about to change — faster and more dramatically than most people inside the industry are prepared for. AI isn't coming to publishing. It's already here. The question isn't whether your workflows will be transformed. The question is whether you'll be the one driving the transformation, or the one reacting to it.</p>
+            <p>I started Kriyadocs to build that platform — end-to-end document workflow technology for academic publishers. Our customers include some of the most respected names in scientific publishing: BMJ, Springer, eLife, AAAS, Brill. Working with them every day has given me a front-row seat to where the pain is, where the opportunity is, and where the industry is quietly, quickly heading. This site is where I think out loud about what I'm seeing.</p>
+          </div>
+          <aside class="about__pull reveal reveal--d1">
+            <p>"Most people predict the future of publishing. I'm already building it."</p>
+          </aside>
+        </div>
+
+        <div class="about__meta reveal">
+          <div class="meta-item">
+            <span class="meta-item__label">Customers include</span>
+            <span class="meta-item__value">BMJ · Springer · eLife · AAAS · Brill</span>
+          </div>
+          <div class="meta-item">
+            <span class="meta-item__label">Company</span>
+            <span class="meta-item__value">Kriyadocs — Publishing Technology</span>
+          </div>
+          <div class="meta-item">
+            <span class="meta-item__label">Focus</span>
+            <span class="meta-item__value">AI in Academic Publishing<br>& Workflow Technology</span>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Divider -->
+    <div class="divider" aria-hidden="true">
+      <div class="divider__line"></div>
+      <div class="divider__mark">◆</div>
+      <div class="divider__line"></div>
+    </div>
+
+    <!-- ==============================
+         SERVICES / WRITING PILLARS
+         ============================== -->
+    <section class="services" id="services">
+      <div class="container">
+        <div class="services__head reveal">
+          <span class="label">What I Write About</span>
+          <h2 class="heading">Two ideas I keep coming back to.</h2>
+        </div>
+        <div class="services__grid">
+          <article class="pillar reveal">
+            <div class="pillar__num" aria-hidden="true">01</div>
+            <h3 class="pillar__title">AI in Academic Publishing</h3>
+            <p class="pillar__body">
+              How many AI tools have you evaluated this year? How many actually understood your editorial workflow? There is an enormous gap between what AI vendors are promising publishers and what is genuinely useful inside a real publishing operation. I write about that gap — and what's on the other side of it. Not theory. What we're building, what's working, and what the next eighteen months look like for publishers who move now.
+            </p>
+            <span class="pillar__tag">Practitioner perspective</span>
+          </article>
+          <article class="pillar reveal reveal--d1">
+            <div class="pillar__num" aria-hidden="true">02</div>
+            <h3 class="pillar__title">The Future of Academic Publishing</h3>
+            <p class="pillar__body">
+              The industry has survived every wave of digital disruption — the internet, open access, preprints. But I believe this next wave is different in kind, not just degree. The publishers who will thrive aren't the ones with the biggest budgets. They're the ones who ask the right questions early. I write about those questions — and I try to answer them before they become urgent.
+            </p>
+            <span class="pillar__tag">Strategic foresight</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==============================
+         ENGAGEMENT TIERS
+         ============================== -->
+    <section class="engage" id="engage">
+      <div class="container">
+        <div class="engage__head reveal">
+          <span class="label">Ways to Engage</span>
+          <h2 class="heading">Three ways to go deeper.</h2>
+        </div>
+        <div class="engage__grid">
+
+          <div class="engage-card engage-card--primary reveal">
+            <div class="engage-card__icon" aria-hidden="true">✦</div>
+            <h3 class="engage-card__title">Follow Along</h3>
+            <p class="engage-card__body">I write about what AI is doing to academic publishing — before it becomes obvious. No trend roundups, no aggregation. Original thinking, from the inside.</p>
+            <a href="#subscribe" class="engage-card__link">Subscribe to the newsletter →</a>
+          </div>
+
+          <div class="engage-card reveal reveal--d1">
+            <div class="engage-card__icon" aria-hidden="true">◈</div>
+            <h3 class="engage-card__title">Hear Me Live</h3>
+            <p class="engage-card__body">I speak at publishing conferences about AI, the future of academic workflows, and what the next era of publishing looks like for those running it. If you're building a programme, I'd love to be in the room.</p>
+            <a href="mailto:ravi@kriyadocs.com?subject=Speaking%20Enquiry" class="engage-card__link">Invite Ravi to speak →</a>
+          </div>
+
+          <div class="engage-card reveal reveal--d2">
+            <div class="engage-card__icon" aria-hidden="true">◇</div>
+            <h3 class="engage-card__title">Compare Notes</h3>
+            <p class="engage-card__body">If you're working through an AI decision, a workflow question, or just trying to make sense of what's happening — I'm easy to reach. No agenda, no pitch. Just a conversation between people who care about the same problems.</p>
+            <a href="mailto:ravi@kriyadocs.com?subject=Let%27s%20Talk" class="engage-card__link">Start a conversation →</a>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==============================
+         TESTIMONIALS
+         ============================== -->
+    <section class="testimonials" id="testimonials">
+      <div class="container">
+        <div class="testimonials__head reveal">
+          <span class="label">What People Say</span>
+        </div>
+        <div class="testimonials__grid">
+
+          <blockquote class="testimonial reveal">
+            <div class="testimonial__mark" aria-hidden="true">"</div>
+            <p class="testimonial__text">
+              I've read a lot of commentary about AI and publishing. Most of it is written by people who have never touched a submission system. Ravi writes like someone who has — because he has. It's the clearest thinking I've come across on where our industry is heading.
+            </p>
+            <footer class="testimonial__footer">
+              <span class="testimonial__name">Editorial Director</span>
+              <span class="testimonial__org">Academic Publisher, Europe</span>
+            </footer>
+          </blockquote>
+
+          <blockquote class="testimonial reveal reveal--d1">
+            <div class="testimonial__mark" aria-hidden="true">"</div>
+            <p class="testimonial__text">
+              We had Ravi speak at our annual conference and the response was remarkable. Publishers in the room said it was the first time they'd heard someone talk about AI in a way that actually mapped to their day-to-day reality. He gave people a framework, not just a forecast.
+            </p>
+            <footer class="testimonial__footer">
+              <span class="testimonial__name">Programme Director</span>
+              <span class="testimonial__org">Publishing Industry Event</span>
+            </footer>
+          </blockquote>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- ==============================
+         SUBSCRIBE / CTA
+         ============================== -->
+    <section class="subscribe" id="subscribe">
+      <div class="container">
+        <div class="subscribe__inner reveal">
+          <span class="label label--light">Subscribe</span>
+          <h2 class="subscribe__heading">
+            I started writing because I couldn't find the publication I wanted to read.
+          </h2>
+          <p class="subscribe__sub">
+            If you're a publisher trying to understand what AI actually means for your organisation — not the vendor pitch version, not the hype version — I hope this becomes that resource for you.
+          </p>
+          <form class="subscribe__form" id="subscribeForm" novalidate>
+            <div class="subscribe__form-row">
+              <input type="text" class="subscribe__input subscribe__input--name" placeholder="Your name" aria-label="Your name">
+              <input type="email" class="subscribe__input" placeholder="your@email.com" aria-label="Email address" required>
+              <button type="submit" class="subscribe__btn">Subscribe →</button>
+            </div>
+            <p class="subscribe__note">Written for publishers. No noise. Unsubscribe any time.</p>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ==============================
+         CONTACT
+         ============================== -->
+    <section class="contact" id="contact">
+      <div class="container">
+        <div class="contact__layout">
+
+          <div class="contact__intro reveal">
+            <span class="label">Get in Touch</span>
+            <h2 class="heading">Want to compare notes?</h2>
+            <p>Whether you're thinking through your AI strategy, considering a speaking invitation, or simply want to talk through what's happening in the industry — I'm easy to reach. No agenda, no pitch.</p>
+            <div class="contact__links">
+              <a href="mailto:ravi@kriyadocs.com" class="contact__link">ravi@kriyadocs.com</a>
+              <a href="https://www.linkedin.com/in/ravi" class="contact__link" target="_blank" rel="noopener noreferrer">LinkedIn →</a>
+            </div>
+          </div>
+
+          <form class="form reveal reveal--d1" id="contactForm" novalidate>
+            <div class="form-field">
+              <label class="form-label" for="cf-name">Name</label>
+              <input type="text" id="cf-name" name="name" class="form-input" placeholder="Your name" required autocomplete="name">
+            </div>
+            <div class="form-field">
+              <label class="form-label" for="cf-email">Email</label>
+              <input type="email" id="cf-email" name="email" class="form-input" placeholder="your@publisher.com" required autocomplete="email">
+            </div>
+            <div class="form-field">
+              <label class="form-label" for="cf-org">Organisation</label>
+              <input type="text" id="cf-org" name="org" class="form-input" placeholder="Your publisher or organisation" autocomplete="organization">
+            </div>
+            <div class="form-field">
+              <label class="form-label" for="cf-msg">Message</label>
+              <textarea id="cf-msg" name="message" class="form-input form-textarea" placeholder="What's on your mind?" rows="4" required></textarea>
+            </div>
+            <button type="submit" class="form-submit">Send message →</button>
+            <p class="form-success" id="formSuccess" role="status">Message sent. I'll be in touch shortly. :-)</p>
+          </form>
+
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==============================
+       FOOTER
+       ============================== -->
+  <footer class="footer" role="contentinfo">
+    <div class="container">
+      <div class="footer__inner">
+        <div class="footer__brand">
+          <span class="footer__name">Ravi</span>
+          <span class="footer__tagline">On the future of academic publishing.</span>
+        </div>
+        <nav class="footer__nav" aria-label="Footer navigation">
+          <a href="#about">About</a>
+          <a href="#services">Writing</a>
+          <a href="#engage">Speaking</a>
+          <a href="#contact">Contact</a>
+          <a href="mailto:ravi@kriyadocs.com">Email</a>
+        </nav>
+        <p class="footer__copy">© 2026 Ravi. All rights reserved.</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    // ================================================
+    // PROGRESS BAR
+    // ================================================
+    const progressBar = document.getElementById('progressBar');
+    window.addEventListener('scroll', () => {
+      const scrolled = window.scrollY;
+      const total = document.documentElement.scrollHeight - window.innerHeight;
+      progressBar.style.width = (scrolled / total * 100) + '%';
+    }, { passive: true });
+
+    // ================================================
+    // NAV SCROLL STATE
+    // ================================================
+    const nav = document.getElementById('nav');
+    window.addEventListener('scroll', () => {
+      nav.classList.toggle('scrolled', window.scrollY > 60);
+    }, { passive: true });
+
+    // ================================================
+    // MOBILE MENU
+    // ================================================
+    const hamburger = document.getElementById('hamburger');
+    const mobileMenu = document.getElementById('mobileMenu');
+
+    hamburger.addEventListener('click', () => {
+      const isOpen = mobileMenu.classList.toggle('open');
+      hamburger.classList.toggle('open', isOpen);
+      hamburger.setAttribute('aria-expanded', isOpen);
+      mobileMenu.setAttribute('aria-hidden', !isOpen);
+      document.body.style.overflow = isOpen ? 'hidden' : '';
+    });
+
+    mobileMenu.querySelectorAll('a').forEach(link => {
+      link.addEventListener('click', () => {
+        mobileMenu.classList.remove('open');
+        hamburger.classList.remove('open');
+        hamburger.setAttribute('aria-expanded', 'false');
+        mobileMenu.setAttribute('aria-hidden', 'true');
+        document.body.style.overflow = '';
+      });
+    });
+
+    // Close on escape
+    document.addEventListener('keydown', e => {
+      if (e.key === 'Escape' && mobileMenu.classList.contains('open')) {
+        mobileMenu.classList.remove('open');
+        hamburger.classList.remove('open');
+        hamburger.setAttribute('aria-expanded', 'false');
+        mobileMenu.setAttribute('aria-hidden', 'true');
+        document.body.style.overflow = '';
+        hamburger.focus();
+      }
+    });
+
+    // ================================================
+    // SCROLL REVEAL
+    // ================================================
+    const observer = new IntersectionObserver(entries => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('visible');
+          observer.unobserve(entry.target);
+        }
+      });
+    }, { threshold: 0.08, rootMargin: '0px 0px -36px 0px' });
+
+    document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
+
+    // ================================================
+    // HERO FORM
+    // ================================================
+    document.getElementById('heroForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const btn = this.querySelector('button');
+      if (btn.disabled) return;
+      btn.disabled = true;
+      btn.textContent = 'Subscribing…';
+      setTimeout(() => {
+        this.reset();
+        btn.textContent = 'Subscribed ✓';
+        btn.style.background = '#1E3A58';
+      }, 900);
+    });
+
+    // ================================================
+    // SUBSCRIBE FORM
+    // ================================================
+    document.getElementById('subscribeForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const btn = this.querySelector('button');
+      if (btn.disabled) return;
+      btn.disabled = true;
+      btn.textContent = 'Subscribing…';
+      setTimeout(() => {
+        this.reset();
+        btn.textContent = 'Subscribed ✓';
+      }, 900);
+    });
+
+    // ================================================
+    // CONTACT FORM
+    // ================================================
+    document.getElementById('contactForm').addEventListener('submit', function(e) {
+      e.preventDefault();
+      const btn = this.querySelector('.form-submit');
+      const success = document.getElementById('formSuccess');
+      if (btn.disabled) return;
+      btn.disabled = true;
+      btn.textContent = 'Sending…';
+      setTimeout(() => {
+        this.reset();
+        btn.style.display = 'none';
+        success.style.display = 'block';
+      }, 1000);
+    });
+  </script>
+
+
+  <!-- ==============================
+       WIDGET LAUNCHER
+       ============================== -->
+  <div id="widget-launcher">
+
+    <!-- Launcher Buttons (shown when no widget is open) -->
+    <div id="launcher-buttons">
+      <button id="proposal-launch-btn" aria-label="Get a proposal">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
+          <polyline points="14 2 14 8 20 8"/>
+          <line x1="16" y1="13" x2="8" y2="13"/><line x1="16" y1="17" x2="8" y2="17"/>
+          <polyline points="10 9 9 9 8 9"/>
+        </svg>
+        <span>Get Proposal</span>
+      </button>
+      <button id="chat-launch-btn" aria-label="Open chat">
+        <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z"/>
+        </svg>
+        <span>Ask me anything</span>
+      </button>
+    </div>
+
+    <!-- Q&A Chat Panel -->
+    <div id="chat-panel" role="dialog" aria-label="Chat with Ravi's assistant" aria-hidden="true">
+      <div id="chat-header">
+        <div id="chat-header-info">
+          <span id="chat-header-title">Ask Ravi</span>
+          <span id="chat-header-sub">AI assistant — responds as Ravi</span>
+        </div>
+        <button id="chat-close-btn" aria-label="Close chat">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>
+          </svg>
+        </button>
+      </div>
+      <div id="chat-messages" role="log" aria-live="polite" aria-label="Chat messages"></div>
+      <div id="chat-input-row">
+        <input type="text" id="chat-input" placeholder="Type your question…" aria-label="Your message" autocomplete="off" maxlength="500">
+        <button id="chat-send" aria-label="Send message">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/>
+          </svg>
+        </button>
+      </div>
+    </div>
+
+    <!-- Proposal Intake Panel -->
+    <div id="proposal-panel" role="dialog" aria-label="Get a proposal from Ravi" aria-hidden="true">
+      <div id="proposal-header">
+        <div id="proposal-header-info">
+          <span id="proposal-header-title">Get a Proposal</span>
+          <span id="proposal-header-sub">Intake — step by step</span>
+        </div>
+        <button id="proposal-close-btn" aria-label="Close proposal intake">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="18" y1="6" x2="6" y2="18"/><line x1="6" y1="6" x2="18" y2="18"/>
+          </svg>
+        </button>
+      </div>
+      <div id="proposal-progress">
+        <span id="proposal-step-text">Step 1 of 6</span>
+        <div id="proposal-progress-track">
+          <div id="proposal-progress-fill"></div>
+        </div>
+      </div>
+      <div id="proposal-messages" role="log" aria-live="polite" aria-label="Proposal conversation"></div>
+      <div id="proposal-input-row">
+        <input type="text" id="proposal-input" placeholder="Your answer…" aria-label="Your answer" autocomplete="off" maxlength="500">
+        <button id="proposal-send" aria-label="Send answer">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+            <line x1="22" y1="2" x2="11" y2="13"/><polygon points="22 2 15 22 11 13 2 9 22 2"/>
+          </svg>
+        </button>
+      </div>
+      <div id="proposal-complete-msg">We'll be in touch shortly. :-)</div>
+    </div>
+
+  </div>
+
+  <style>
+    /* ── Widget Launcher ── */
+    #widget-launcher {
+      position: fixed;
+      bottom: 28px;
+      right: 28px;
+      z-index: 9999;
+      font-family: 'Jost', 'Helvetica Neue', Arial, sans-serif;
+    }
+
+    #launcher-buttons {
+      display: flex;
+      flex-direction: column;
+      align-items: flex-end;
+      gap: 10px;
+      transition: opacity 0.2s, transform 0.2s;
+    }
+
+    #launcher-buttons.hidden {
+      opacity: 0;
+      pointer-events: none;
+      transform: translateY(6px);
+    }
+
+    #chat-launch-btn, #proposal-launch-btn {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      padding: 14px 22px 14px 18px;
+      color: #FDFAF5;
+      border: none;
+      border-radius: 100px;
+      cursor: pointer;
+      font-family: inherit;
+      font-size: 0.8125rem;
+      font-weight: 400;
+      letter-spacing: 0.04em;
+      transition: background 0.25s, box-shadow 0.25s, transform 0.2s;
+      white-space: nowrap;
+    }
+
+    #chat-launch-btn {
+      background: #B8722A;
+      box-shadow: 0 4px 20px rgba(184,114,42,0.35);
+    }
+
+    #chat-launch-btn:hover {
+      background: #D4893A;
+      transform: translateY(-2px);
+      box-shadow: 0 6px 24px rgba(184,114,42,0.45);
+    }
+
+    #proposal-launch-btn {
+      background: #1E3A58;
+      box-shadow: 0 4px 20px rgba(30,58,88,0.35);
+    }
+
+    #proposal-launch-btn:hover {
+      background: #2A4F78;
+      transform: translateY(-2px);
+      box-shadow: 0 6px 24px rgba(30,58,88,0.45);
+    }
+
+    /* ── Shared Panel Styles ── */
+    #chat-panel, #proposal-panel {
+      position: absolute;
+      bottom: 0;
+      right: 0;
+      width: 380px;
+      max-height: 520px;
+      background: #F5F0E8;
+      border: 1px solid #1C1610;
+      display: flex;
+      flex-direction: column;
+      box-shadow: 0 16px 56px rgba(28,22,16,0.18);
+      opacity: 0;
+      transform: translateY(12px) scale(0.97);
+      pointer-events: none;
+      transition: opacity 0.25s cubic-bezier(0.16,1,0.3,1), transform 0.25s cubic-bezier(0.16,1,0.3,1);
+      transform-origin: bottom right;
+    }
+
+    #chat-panel.open, #proposal-panel.open {
+      opacity: 1;
+      transform: translateY(0) scale(1);
+      pointer-events: auto;
+    }
+
+    /* ── Q&A Header ── */
+    #chat-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 16px 18px;
+      background: #1C1610;
+      color: #F5F0E8;
+      flex-shrink: 0;
+    }
+
+    #chat-header-info { display: flex; flex-direction: column; gap: 2px; }
+
+    #chat-header-title {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 1.125rem;
+      font-weight: 500;
+      letter-spacing: 0.01em;
+    }
+
+    #chat-header-sub {
+      font-size: 0.6875rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: rgba(245,240,232,0.45);
+    }
+
+    #chat-close-btn {
+      background: none;
+      border: none;
+      color: rgba(245,240,232,0.6);
+      cursor: pointer;
+      padding: 4px;
+      display: flex;
+      align-items: center;
+      transition: color 0.2s;
+    }
+
+    #chat-close-btn:hover { color: #F5F0E8; }
+
+    /* ── Proposal Header ── */
+    #proposal-header {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 16px 18px;
+      background: #1E3A58;
+      color: #F5F0E8;
+      flex-shrink: 0;
+    }
+
+    #proposal-header-info { display: flex; flex-direction: column; gap: 2px; }
+
+    #proposal-header-title {
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-size: 1.125rem;
+      font-weight: 500;
+      letter-spacing: 0.01em;
+    }
+
+    #proposal-header-sub {
+      font-size: 0.6875rem;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: rgba(245,240,232,0.45);
+    }
+
+    #proposal-close-btn {
+      background: none;
+      border: none;
+      color: rgba(245,240,232,0.6);
+      cursor: pointer;
+      padding: 4px;
+      display: flex;
+      align-items: center;
+      transition: color 0.2s;
+    }
+
+    #proposal-close-btn:hover { color: #F5F0E8; }
+
+    /* ── Proposal Progress Bar ── */
+    #proposal-progress {
+      padding: 10px 18px;
+      background: #EAE3D5;
+      border-bottom: 1px solid #D6CCBB;
+      flex-shrink: 0;
+      display: flex;
+      flex-direction: column;
+      gap: 6px;
+    }
+
+    #proposal-step-text {
+      font-size: 0.6875rem;
+      font-weight: 400;
+      letter-spacing: 0.1em;
+      text-transform: uppercase;
+      color: #B8722A;
+    }
+
+    #proposal-progress-track {
+      height: 3px;
+      background: #D6CCBB;
+      border-radius: 2px;
+      overflow: hidden;
+    }
+
+    #proposal-progress-fill {
+      height: 100%;
+      background: #B8722A;
+      border-radius: 2px;
+      width: 0%;
+      transition: width 0.4s cubic-bezier(0.16,1,0.3,1);
+    }
+
+    /* ── Shared Messages Area ── */
+    #chat-messages, #proposal-messages {
+      flex: 1;
+      overflow-y: auto;
+      padding: 18px 16px;
+      display: flex;
+      flex-direction: column;
+      gap: 12px;
+      scroll-behavior: smooth;
+    }
+
+    .chat-msg {
+      max-width: 82%;
+      padding: 11px 14px;
+      font-size: 0.9rem;
+      line-height: 1.6;
+      word-break: break-word;
+    }
+
+    .chat-msg--user {
+      background: #1E3A58;
+      color: #F5F0E8;
+      align-self: flex-end;
+      border-radius: 16px 16px 4px 16px;
+    }
+
+    .chat-msg--assistant {
+      background: #EAE3D5;
+      color: #1C1610;
+      align-self: flex-start;
+      border-radius: 16px 16px 16px 4px;
+      border: 1px solid #D6CCBB;
+    }
+
+    .chat-msg--error {
+      background: #f8d7da;
+      color: #721c24;
+      align-self: flex-start;
+      border-radius: 16px 16px 16px 4px;
+      font-size: 0.8125rem;
+    }
+
+    /* ── Typing Indicators ── */
+    #chat-typing, #proposal-typing {
+      display: none;
+      align-items: center;
+      gap: 5px;
+      padding: 11px 14px;
+      background: #EAE3D5;
+      border: 1px solid #D6CCBB;
+      border-radius: 16px 16px 16px 4px;
+      align-self: flex-start;
+    }
+
+    #chat-typing.visible, #proposal-typing.visible { display: flex; }
+
+    .chat-dot {
+      width: 7px;
+      height: 7px;
+      border-radius: 50%;
+      background: #B8722A;
+      animation: chatDotBounce 1.2s ease-in-out infinite;
+    }
+
+    .chat-dot:nth-child(2) { animation-delay: 0.18s; }
+    .chat-dot:nth-child(3) { animation-delay: 0.36s; }
+
+    @keyframes chatDotBounce {
+      0%, 80%, 100% { transform: scale(0.7); opacity: 0.4; }
+      40% { transform: scale(1); opacity: 1; }
+    }
+
+    /* ── Input Rows ── */
+    #chat-input-row, #proposal-input-row {
+      display: flex;
+      border-top: 1px solid #D6CCBB;
+      flex-shrink: 0;
+    }
+
+    #chat-input, #proposal-input {
+      flex: 1;
+      padding: 14px 16px;
+      background: transparent;
+      border: none;
+      outline: none;
+      font-family: 'Jost', 'Helvetica Neue', Arial, sans-serif;
+      font-size: 0.9rem;
+      font-weight: 300;
+      color: #1C1610;
+    }
+
+    #chat-input::placeholder, #proposal-input::placeholder { color: #A89880; }
+
+    #chat-send {
+      padding: 14px 18px;
+      background: #1C1610;
+      color: #F5F0E8;
+      border: none;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: background 0.2s;
+      flex-shrink: 0;
+    }
+
+    #chat-send:hover { background: #1E3A58; }
+    #chat-send:disabled { opacity: 0.45; cursor: not-allowed; }
+
+    #proposal-send {
+      padding: 14px 18px;
+      background: #1E3A58;
+      color: #F5F0E8;
+      border: none;
+      cursor: pointer;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: background 0.2s;
+      flex-shrink: 0;
+    }
+
+    #proposal-send:hover { background: #2A4F78; }
+    #proposal-send:disabled { opacity: 0.45; cursor: not-allowed; }
+
+    /* ── Proposal Complete State ── */
+    #proposal-complete-msg {
+      display: none;
+      padding: 16px 18px;
+      text-align: center;
+      font-family: 'Cormorant Garamond', Georgia, serif;
+      font-style: italic;
+      font-size: 0.9375rem;
+      color: #1E3A58;
+      border-top: 1px solid #D6CCBB;
+      background: #EAE3D5;
+      flex-shrink: 0;
+    }
+
+    /* ── Mobile ── */
+    @media (max-width: 480px) {
+      #widget-launcher { bottom: 16px; right: 16px; left: 16px; }
+      #launcher-buttons { align-items: flex-end; }
+      #chat-panel, #proposal-panel { width: 100%; max-width: 100%; right: 0; }
+    }
+  </style>
+
+  <script>
+    (function () {
+
+      // ── Elements: launcher ──
+      var launcherBtns    = document.getElementById('launcher-buttons');
+
+      // ── Elements: Q&A ──
+      var chatLaunchBtn   = document.getElementById('chat-launch-btn');
+      var chatPanel       = document.getElementById('chat-panel');
+      var chatCloseBtn    = document.getElementById('chat-close-btn');
+      var chatMsgs        = document.getElementById('chat-messages');
+      var chatInput       = document.getElementById('chat-input');
+      var chatSend        = document.getElementById('chat-send');
+
+      // ── Elements: Proposal ──
+      var proposalLaunchBtn    = document.getElementById('proposal-launch-btn');
+      var proposalPanel        = document.getElementById('proposal-panel');
+      var proposalCloseBtn     = document.getElementById('proposal-close-btn');
+      var proposalMsgs         = document.getElementById('proposal-messages');
+      var proposalInput        = document.getElementById('proposal-input');
+      var proposalSend         = document.getElementById('proposal-send');
+      var proposalStepText     = document.getElementById('proposal-step-text');
+      var proposalFill         = document.getElementById('proposal-progress-fill');
+      var proposalInputRow     = document.getElementById('proposal-input-row');
+      var proposalCompleteMsg  = document.getElementById('proposal-complete-msg');
+
+      // ── State: Q&A ──
+      var chatHistory  = [];
+      var chatIsOpen   = false;
+
+      // ── State: Proposal ──
+      var proposalHistory     = [];
+      var proposalCurrentStep = 0;
+      var proposalComplete    = false;
+      var proposalIsOpen      = false;
+      var proposalStarted     = false;
+
+      // ── Typing indicators (created dynamically) ──
+      var chatTyping = document.createElement('div');
+      chatTyping.id = 'chat-typing';
+      chatTyping.setAttribute('aria-label', 'Ravi is typing');
+      chatTyping.innerHTML = '<div class="chat-dot"></div><div class="chat-dot"></div><div class="chat-dot"></div>';
+      chatMsgs.appendChild(chatTyping);
+
+      var proposalTyping = document.createElement('div');
+      proposalTyping.id = 'proposal-typing';
+      proposalTyping.setAttribute('aria-label', 'Ravi is typing');
+      proposalTyping.innerHTML = '<div class="chat-dot"></div><div class="chat-dot"></div><div class="chat-dot"></div>';
+      proposalMsgs.appendChild(proposalTyping);
+
+      // ── Launcher helpers ──
+      function hideLauncher() { launcherBtns.classList.add('hidden'); }
+      function showLauncher() { launcherBtns.classList.remove('hidden'); }
+
+      // ====================================================
+      // Q&A WIDGET
+      // ====================================================
+
+      function openChat() {
+        if (proposalIsOpen) closeProposal();
+        chatIsOpen = true;
+        hideLauncher();
+        chatPanel.classList.add('open');
+        chatPanel.setAttribute('aria-hidden', 'false');
+        if (chatHistory.length === 0) {
+          addChatMsg('assistant', "What brings you here? Whether you're curious about Kriyadocs, academic publishing, or just want to compare notes — I'm here. :-)");
+        }
+        setTimeout(function () { chatInput.focus(); }, 250);
+      }
+
+      function closeChat() {
+        chatIsOpen = false;
+        chatPanel.classList.remove('open');
+        chatPanel.setAttribute('aria-hidden', 'true');
+        showLauncher();
+      }
+
+      function addChatMsg(role, text) {
+        var div = document.createElement('div');
+        div.className = 'chat-msg chat-msg--' + role;
+        div.textContent = text;
+        chatMsgs.insertBefore(div, chatTyping);
+        chatMsgs.scrollTop = chatMsgs.scrollHeight;
+      }
+
+      function setChatDisabled(disabled) {
+        chatInput.disabled = disabled;
+        chatSend.disabled = disabled;
+      }
+
+      function sendChatMessage() {
+        var text = chatInput.value.trim();
+        if (!text || chatSend.disabled) return;
+
+        addChatMsg('user', text);
+        chatHistory.push({ role: 'user', content: text });
+        chatInput.value = '';
+        setChatDisabled(true);
+        chatTyping.classList.add('visible');
+        chatMsgs.scrollTop = chatMsgs.scrollHeight;
+
+        fetch('/api/chat', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ messages: chatHistory }),
+        })
+        .then(function (res) { return res.json().then(function (d) { return { ok: res.ok, data: d }; }); })
+        .then(function (result) {
+          chatTyping.classList.remove('visible');
+          if (!result.ok || result.data.error) {
+            addChatMsg('error', result.data.error || 'Something went wrong. Please try again.');
+          } else {
+            addChatMsg('assistant', result.data.reply);
+            chatHistory.push({ role: 'assistant', content: result.data.reply });
+          }
+        })
+        .catch(function () {
+          chatTyping.classList.remove('visible');
+          addChatMsg('error', "Could not reach the server. Make sure it's running on port 3000.");
+        })
+        .finally(function () {
+          setChatDisabled(false);
+          if (chatIsOpen) chatInput.focus();
+        });
+      }
+
+      // ====================================================
+      // PROPOSAL WIDGET
+      // ====================================================
+
+      function updateProposalProgress(step) {
+        proposalStepText.textContent = 'Step ' + step + ' of 6';
+        proposalFill.style.width = (step / 6 * 100) + '%';
+      }
+
+      function openProposal() {
+        if (chatIsOpen) closeChat();
+        proposalIsOpen = true;
+        hideLauncher();
+        proposalPanel.classList.add('open');
+        proposalPanel.setAttribute('aria-hidden', 'false');
+
+        if (!proposalStarted) {
+          proposalStarted = true;
+          startProposalIntake();
+        } else {
+          if (proposalCurrentStep > 0) updateProposalProgress(proposalCurrentStep);
+          if (proposalComplete) {
+            proposalInputRow.style.display = 'none';
+            proposalCompleteMsg.style.display = 'block';
+          } else {
+            setTimeout(function () { proposalInput.focus(); }, 250);
+          }
+        }
+      }
+
+      function closeProposal() {
+        proposalIsOpen = false;
+        proposalPanel.classList.remove('open');
+        proposalPanel.setAttribute('aria-hidden', 'true');
+        showLauncher();
+      }
+
+      function addProposalMsg(role, text) {
+        var div = document.createElement('div');
+        div.className = 'chat-msg chat-msg--' + role;
+        div.textContent = text;
+        proposalMsgs.insertBefore(div, proposalTyping);
+        proposalMsgs.scrollTop = proposalMsgs.scrollHeight;
+      }
+
+      function setProposalDisabled(disabled) {
+        proposalInput.disabled = disabled;
+        proposalSend.disabled = disabled;
+      }
+
+      function handleProposalResponse(result) {
+        proposalTyping.classList.remove('visible');
+        if (!result.ok || result.data.error) {
+          addProposalMsg('error', result.data.error || 'Something went wrong. Please try again.');
+          setProposalDisabled(false);
+          return;
+        }
+        addProposalMsg('assistant', result.data.reply);
+        proposalHistory.push({ role: 'assistant', content: result.data.reply });
+        if (result.data.intake_step != null) {
+          proposalCurrentStep = result.data.intake_step;
+          updateProposalProgress(proposalCurrentStep);
+        }
+        if (result.data.intake_complete) {
+          proposalComplete = true;
+          proposalInputRow.style.display = 'none';
+          proposalCompleteMsg.style.display = 'block';
+        } else {
+          setProposalDisabled(false);
+          if (proposalIsOpen) proposalInput.focus();
+        }
+      }
+
+      function callProposalAPI() {
+        return fetch('/api/chat', {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ messages: proposalHistory, mode: 'intake' }),
+        })
+        .then(function (res) { return res.json().then(function (d) { return { ok: res.ok, data: d }; }); });
+      }
+
+      function startProposalIntake() {
+        proposalHistory.push({ role: 'user', content: "I'd like to get a proposal." });
+        setProposalDisabled(true);
+        proposalTyping.classList.add('visible');
+        proposalMsgs.scrollTop = proposalMsgs.scrollHeight;
+
+        callProposalAPI()
+          .then(handleProposalResponse)
+          .catch(function () {
+            proposalTyping.classList.remove('visible');
+            addProposalMsg('error', "Could not reach the server. Make sure it's running on port 3000.");
+            setProposalDisabled(false);
+            proposalStarted = false;
+          });
+      }
+
+      function sendProposalMessage() {
+        var text = proposalInput.value.trim();
+        if (!text || proposalSend.disabled || proposalComplete) return;
+
+        addProposalMsg('user', text);
+        proposalHistory.push({ role: 'user', content: text });
+        proposalInput.value = '';
+        setProposalDisabled(true);
+        proposalTyping.classList.add('visible');
+        proposalMsgs.scrollTop = proposalMsgs.scrollHeight;
+
+        callProposalAPI()
+          .then(handleProposalResponse)
+          .catch(function () {
+            proposalTyping.classList.remove('visible');
+            addProposalMsg('error', "Could not reach the server. Make sure it's running on port 3000.");
+            setProposalDisabled(false);
+          });
+      }
+
+      // ====================================================
+      // EVENT LISTENERS
+      // ====================================================
+
+      chatLaunchBtn.addEventListener('click', openChat);
+      chatCloseBtn.addEventListener('click', closeChat);
+      chatSend.addEventListener('click', sendChatMessage);
+      chatInput.addEventListener('keydown', function (e) {
+        if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); sendChatMessage(); }
+      });
+
+      proposalLaunchBtn.addEventListener('click', openProposal);
+      proposalCloseBtn.addEventListener('click', closeProposal);
+      proposalSend.addEventListener('click', sendProposalMessage);
+      proposalInput.addEventListener('keydown', function (e) {
+        if (e.key === 'Enter' && !e.shiftKey) { e.preventDefault(); sendProposalMessage(); }
+      });
+
+      document.addEventListener('keydown', function (e) {
+        if (e.key === 'Escape') {
+          if (chatIsOpen) closeChat();
+          if (proposalIsOpen) closeProposal();
+        }
+      });
+
+    })();
+  </script>
+
+</body>
+</html>
